@@ -10,4 +10,4 @@ A creative studio. We make logos, videos, ads and websites that move.
 
 **[See the whole portfolio](https://github.com/holdthenmove/portfolio)**
 
-[Instagram](https://www.instagram.com/holdthenmove/) &nbsp;&nbsp; [hello@holdthenmove.com](mailto:hello@holdthenmove.com)
+[holdthenmove.com](https://holdthenmove.com) &nbsp;&nbsp; [Instagram](https://www.instagram.com/holdthenmove/) &nbsp;&nbsp; [hello@holdthenmove.com](mailto:hello@holdthenmove.com)
